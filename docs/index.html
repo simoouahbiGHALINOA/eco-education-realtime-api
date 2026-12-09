@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A bounded polling API for cohort learning progress and attendance events.">
+    <title>ECO Education Realtime API</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17243a; background: #f3f6fb; }
+      body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; }
+      h1 { line-height: 1.1; color: #3730a3; }
+      section, pre { background: white; border: 1px solid #d8dced; border-radius: .75rem; padding: 1.25rem; }
+      code { color: #3730a3; }
+      li { margin: .5rem 0; }
+      a { color: #3730a3; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Education signals · TypeScript service</p>
+      <h1>Follow cohort progress and attendance, one bounded event at a time.</h1>
+      <p>Ingest validated progress and attendance observations, then poll a cohort feed with stable sequence cursors. No broker or database is required for a local development run.</p>
+      <section>
+        <h2>Observation types</h2>
+        <ul>
+          <li><strong>Progress:</strong> student/course completion percentage from 0 to 100.</li>
+          <li><strong>Attendance:</strong> present, absent, late, or excused status.</li>
+          <li><strong>Polling:</strong> cohort filter, exclusive cursor, and page sizes capped at 200.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Bounded by design</h2>
+        <p>Retains up to 10,000 observations and 500 cohorts in memory. Validation rejects malformed IDs, non-UTC/future timestamps, invalid statuses, and out-of-range completion.</p>
+        <p><a href="architecture.md">Read the architecture notes</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-education-realtime-api">Source and API usage</a></p>
+      </section>
+      <pre><code>POST /observations
+GET  /observations?cohortId=cohort-2026-fall&amp;after=0&amp;limit=100</code></pre>
+    </main>
+  </body>
+</html>

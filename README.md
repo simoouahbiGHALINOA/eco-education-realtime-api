@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-education-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-education-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-education-realtime-api/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🎓 Education Realtime Api
+
+**About 📚:** Bounded cohort progress and attendance observations with 📡 validation and cursor polling. | ECO-SYS
+
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-education-realtime-api/](https://simoouahbighalinoa.github.io/eco-education-realtime-api/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍄
+
+🦀 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->

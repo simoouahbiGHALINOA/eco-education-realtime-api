@@ -41,3 +41,17 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+// ECO-SYS repository-specific model for eco-education-realtime-api.
+model EcosysEducationRealtimeApiRealtimeEvent {
+  id                 String   @id @default(cuid())
+  ecosystemProjectId String
+  channelKey          String
+  eventType           String
+  payload             Json
+  publishedAt         DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, channelKey, publishedAt])
+  @@map("eco_education_realtime_api_realtimeevents")
+}
